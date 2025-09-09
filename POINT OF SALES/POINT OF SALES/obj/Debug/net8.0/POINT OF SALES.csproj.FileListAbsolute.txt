@@ -1,0 +1,14 @@
+C:\Users\Anthony\source\repos\POINT OF SALES\POINT OF SALES\obj\Debug\net8.0\POINT OF SALES.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anthony\source\repos\POINT OF SALES\POINT OF SALES\obj\Debug\net8.0\POINT OF SALES.AssemblyInfoInputs.cache
+C:\Users\Anthony\source\repos\POINT OF SALES\POINT OF SALES\obj\Debug\net8.0\POINT OF SALES.AssemblyInfo.cs
+C:\Users\Anthony\source\repos\POINT OF SALES\POINT OF SALES\obj\Debug\net8.0\POINT OF SALES.csproj.CoreCompileInputs.cache
+C:\Users\Anthony\source\repos\POINT OF SALES\POINT OF SALES\bin\Debug\net8.0\POINT OF SALES.exe
+C:\Users\Anthony\source\repos\POINT OF SALES\POINT OF SALES\bin\Debug\net8.0\POINT OF SALES.deps.json
+C:\Users\Anthony\source\repos\POINT OF SALES\POINT OF SALES\bin\Debug\net8.0\POINT OF SALES.runtimeconfig.json
+C:\Users\Anthony\source\repos\POINT OF SALES\POINT OF SALES\bin\Debug\net8.0\POINT OF SALES.dll
+C:\Users\Anthony\source\repos\POINT OF SALES\POINT OF SALES\bin\Debug\net8.0\POINT OF SALES.pdb
+C:\Users\Anthony\source\repos\POINT OF SALES\POINT OF SALES\obj\Debug\net8.0\POINT OF SALES.dll
+C:\Users\Anthony\source\repos\POINT OF SALES\POINT OF SALES\obj\Debug\net8.0\refint\POINT OF SALES.dll
+C:\Users\Anthony\source\repos\POINT OF SALES\POINT OF SALES\obj\Debug\net8.0\POINT OF SALES.pdb
+C:\Users\Anthony\source\repos\POINT OF SALES\POINT OF SALES\obj\Debug\net8.0\POINT OF SALES.genruntimeconfig.cache
+C:\Users\Anthony\source\repos\POINT OF SALES\POINT OF SALES\obj\Debug\net8.0\ref\POINT OF SALES.dll
